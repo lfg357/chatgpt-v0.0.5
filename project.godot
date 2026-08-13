@@ -1,0 +1,21 @@
+; Engine configuration file.
+; P0 intentionally has no external dependencies.
+config_version=5
+
+[application]
+config/name="宇宙胃袋 P0"
+run/main_scene="res://presentation/main.tscn"
+
+[display]
+
+[display/window]
+size/viewport_width=1920
+size/viewport_height=1080
+size/window_width_override=1280
+size/window_height_override=720
+stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
